@@ -1,0 +1,1 @@
+This project implements a Morse code encoder and LED flasher for the Arduino Mega 2560 using AVR assembly. It converts uppercase text messages into a compact one-byte Morse representation and displays them via LEDs with correct dot, dash, and spacing timing. The solution demonstrates low-level hardware control, stack-based parameter passing, and program-memory lookup tables.
